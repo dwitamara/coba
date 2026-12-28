@@ -1,0 +1,1 @@
+Yes, I have hands-on experience with SQL and API integration through 5+ academic projects. I have used SQL for database management and data retrieval, as well as APIs to connect applications and exchange data. Some of these projects were developed using frameworks such as Laravel and CodeIgniter 3 (CI3).
