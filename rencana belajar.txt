@@ -1,2 +1,4 @@
 belaajr yt
 belajar js
+belajar inggris
+belajar vue
